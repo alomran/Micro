@@ -7,6 +7,14 @@
 	"items": [
 		
 			{
+				"id": "http://ahmed.micro.blog/2026/11/26/iranian-drone-attack-on-kuwait.html",
+				
+				"content_html": "<p>Iranian drone attack on Kuwait <a href=\"https://www.ft.com/content/e5f3128d-5f8b-416c-90d1-2549175cb091\">kills two Italians</a> working for German defence company Rheinmetall.</p>\n",
+				"content_text": "Iranian drone attack on Kuwait [kills two Italians](https://www.ft.com/content/e5f3128d-5f8b-416c-90d1-2549175cb091) working for German defence company Rheinmetall.\n",
+				"date_published": "2026-11-26T19:28:01+03:00",
+				"url": "https://blog.alomran.me/2026/11/26/iranian-drone-attack-on-kuwait.html"
+			},
+			{
 				"id": "http://ahmed.micro.blog/2026/11/03/saudi-arabia-postpones-asian-cup.html",
 				
 				"content_html": "<p>Saudi Arabia <a href=\"https://www.ft.com/content/d92053ff-a6fb-4672-93ff-4cb55cb87786\">postpones 2027 Asian Cup</a> from January to December.</p>\n",
